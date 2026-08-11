@@ -1,0 +1,103 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dA:/Digital Design/processor_RV_321_singel_cycle
+vclk_divider
+!s110 1786267303
+!i10b 1
+!s100 9`ZjWYk43bmJH=kb>nbUH1
+Z0 !s11b Dg1SIo80bB@j0V0VzS_@n1
+Ihi^_]IlN6ZlUWD5lJ^OOW1
+Z1 VDg1SIo80bB@j0V0VzS_@n1
+Z2 dA:/Digital Design/digital_clock
+w1786266824
+8A:/Digital Design/digital_clock/clk_divider.v
+FA:/Digital Design/digital_clock/clk_divider.v
+!i122 9
+L0 1 26
+Z3 OV;L;2020.1;71
+r1
+!s85 0
+31
+Z4 !s108 1786267303.000000
+!s107 A:/Digital Design/digital_clock/clk_divider.v|
+!s90 -reportprogress|300|-work|work|-stats=none|A:/Digital Design/digital_clock/clk_divider.v|
+!i113 1
+Z5 o-work work
+Z6 tCvgOpt 0
+vcounters
+Z7 !s110 1786267304
+!i10b 1
+!s100 =?l4hYe;XSOiHLJeh^<^K1
+R0
+I`6<SDCFW6C5Q1_S21Ffk20
+R1
+R2
+w1785232367
+8A:/Digital Design/digital_clock/counters.v
+FA:/Digital Design/digital_clock/counters.v
+!i122 10
+L0 1 64
+R3
+r1
+!s85 0
+31
+R4
+!s107 A:/Digital Design/digital_clock/counters.v|
+!s90 -reportprogress|300|-work|work|-stats=none|A:/Digital Design/digital_clock/counters.v|
+!i113 1
+R5
+R6
+vtb_top_clock
+R7
+!i10b 1
+!s100 4a]TY@akB4HJLJSLQ7YYS1
+R0
+IgZ;CW35[cA3_]8lH0bM:U2
+R1
+R2
+w1786267270
+8A:/Digital Design/digital_clock/tb_top_clock.v
+FA:/Digital Design/digital_clock/tb_top_clock.v
+!i122 12
+L0 1 63
+R3
+r1
+!s85 0
+31
+Z8 !s108 1786267304.000000
+!s107 A:/Digital Design/digital_clock/tb_top_clock.v|
+!s90 -reportprogress|300|-work|work|-stats=none|A:/Digital Design/digital_clock/tb_top_clock.v|
+!i113 1
+R5
+R6
+vtop_clock
+R7
+!i10b 1
+!s100 RP@a^@@]Df`B3Uh@RgE]D0
+R0
+IWDDjC^MmILlZ6g>?S>LGV0
+R1
+R2
+w1785490360
+8A:/Digital Design/digital_clock/top_clock.v
+FA:/Digital Design/digital_clock/top_clock.v
+!i122 11
+L0 1 37
+R3
+r1
+!s85 0
+31
+R8
+!s107 A:/Digital Design/digital_clock/top_clock.v|
+!s90 -reportprogress|300|-work|work|-stats=none|A:/Digital Design/digital_clock/top_clock.v|
+!i113 1
+R5
+R6

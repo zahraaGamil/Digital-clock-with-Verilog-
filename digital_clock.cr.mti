@@ -1,0 +1,29 @@
+{A:/Digital Design/digital_clock/counters.v} {1 {vlog -work work -stats=none {A:/Digital Design/digital_clock/counters.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module counters
+
+Top level modules:
+	counters
+
+} {} {}} {A:/Digital Design/digital_clock/tb_top_clock.v} {1 {vlog -work work -stats=none {A:/Digital Design/digital_clock/tb_top_clock.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module tb_top_clock
+
+Top level modules:
+	tb_top_clock
+
+} {} {}} {A:/Digital Design/digital_clock/clk_divider.v} {1 {vlog -work work -stats=none {A:/Digital Design/digital_clock/clk_divider.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module clk_divider
+
+Top level modules:
+	clk_divider
+
+} {} {}} {A:/Digital Design/digital_clock/top_clock.v} {1 {vlog -work work -stats=none {A:/Digital Design/digital_clock/top_clock.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module top_clock
+
+Top level modules:
+	top_clock
+
+} {} {}}
